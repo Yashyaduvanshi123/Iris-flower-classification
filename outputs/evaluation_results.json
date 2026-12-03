@@ -1,0 +1,208 @@
+{
+  "dataset": {
+    "total_samples": 150,
+    "num_features": 4,
+    "num_classes": 3,
+    "feature_names": [
+      "Sepal Length (cm)",
+      "Sepal Width (cm)",
+      "Petal Length (cm)",
+      "Petal Width (cm)"
+    ],
+    "class_names": [
+      "Iris Setosa",
+      "Iris Versicolor",
+      "Iris Virginica"
+    ],
+    "train_samples": 120,
+    "test_samples": 30,
+    "missing_values": 0,
+    "class_distribution": {
+      "Iris Setosa": 50,
+      "Iris Versicolor": 50,
+      "Iris Virginica": 50
+    }
+  },
+  "models": {
+    "KNN": {
+      "description": "K-Nearest Neighbors (k=5) with StandardScaler Pipeline",
+      "model_file": "knn_model.pkl",
+      "accuracy": 0.9333333333333333,
+      "precision_macro": 0.9444444444444445,
+      "recall_macro": 0.9333333333333332,
+      "f1_macro": 0.9326599326599326,
+      "training_time_seconds": 0.006855900000005022,
+      "training_time_ms": 6.855900000005022,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "classification_report": {
+        "Iris Setosa": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Iris Versicolor": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1-score": 0.9090909090909091,
+          "support": 10.0
+        },
+        "Iris Virginica": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1-score": 0.8888888888888888,
+          "support": 10.0
+        },
+        "accuracy": 0.9333333333333333,
+        "macro avg": {
+          "precision": 0.9444444444444445,
+          "recall": 0.9333333333333332,
+          "f1-score": 0.9326599326599326,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.9444444444444445,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9326599326599326,
+          "support": 30.0
+        }
+      }
+    },
+    "Decision Tree": {
+      "description": "Decision Tree Classifier (random_state=42)",
+      "model_file": "decision_tree_model.pkl",
+      "accuracy": 0.9333333333333333,
+      "precision_macro": 0.9333333333333332,
+      "recall_macro": 0.9333333333333332,
+      "f1_macro": 0.9333333333333332,
+      "training_time_seconds": 0.0034651999999368854,
+      "training_time_ms": 3.4651999999368854,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ],
+      "classification_report": {
+        "Iris Setosa": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Iris Versicolor": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1-score": 0.9,
+          "support": 10.0
+        },
+        "Iris Virginica": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1-score": 0.9,
+          "support": 10.0
+        },
+        "accuracy": 0.9333333333333333,
+        "macro avg": {
+          "precision": 0.9333333333333332,
+          "recall": 0.9333333333333332,
+          "f1-score": 0.9333333333333332,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9333333333333333,
+          "support": 30.0
+        }
+      }
+    },
+    "Logistic Regression": {
+      "description": "Logistic Regression (max_iter=1000, random_state=42) with StandardScaler Pipeline",
+      "model_file": "logistic_regression_model.pkl",
+      "accuracy": 0.9333333333333333,
+      "precision_macro": 0.9333333333333332,
+      "recall_macro": 0.9333333333333332,
+      "f1_macro": 0.9333333333333332,
+      "training_time_seconds": 0.01610449999998309,
+      "training_time_ms": 16.10449999998309,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ],
+      "classification_report": {
+        "Iris Setosa": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Iris Versicolor": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1-score": 0.9,
+          "support": 10.0
+        },
+        "Iris Virginica": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1-score": 0.9,
+          "support": 10.0
+        },
+        "accuracy": 0.9333333333333333,
+        "macro avg": {
+          "precision": 0.9333333333333332,
+          "recall": 0.9333333333333332,
+          "f1-score": 0.9333333333333332,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9333333333333333,
+          "support": 30.0
+        }
+      }
+    }
+  }
+}
